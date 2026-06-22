@@ -1,0 +1,19 @@
+
+================================
+        PATIENT REPORT
+================================
+
+Age           : 1000.0
+Memory Score  : 3.0
+Thinking      : 3.0
+Decision      : 10.0
+
+MRI Status    : No MRI Uploaded
+
+Risk Level    : LOW
+Prediction    : Normal
+
+Recommendation:
+Healthy Lifestyle
+
+================================
